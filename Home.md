@@ -1,7 +1,7 @@
 ### Database design
-**1. URL trie **
+* **URL trie**
      trie is created of all the visited url and unique url id is stored in the leaf.
-**2. Keyword trie**
+* **Keyword trie**
      trie is created of all the keywords present in the webpage and the leaves of this trie holds the binary avl tree of all the url id where the keyword is present along with the frequency of that keyword in the webpage.
 
 ### Search algorithm
