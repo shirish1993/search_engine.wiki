@@ -1,3 +1,5 @@
+
+***
 ### Database design
 **1. URL trie **
      trie is created of all the visited url and unique url id is stored in the leaf.
@@ -11,6 +13,7 @@ E.g. users searches for "hello world programming"
    (most relevant)
 * now get the intersection of all possible combinations taking 2 at a time and taking 1 at a time.
 * now get the union of all the intersections avl trees.
+
 ---
 so the final order of the result will be
 * the urls containing all the three keywords(arranged in order of frequency of keyword in url)
