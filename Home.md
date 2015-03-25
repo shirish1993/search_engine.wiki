@@ -7,12 +7,11 @@
 ### Search algorithm
 E.g. users searches for "hello world programming"
 * it gets the avl tree for each keyword which contains all the url id where that keyword is present
-   _Output:_
-   3 avl trees
 * it gets the intersection of 3 avl trees which will give the url ids that contains all the three keywords
    (most relevant)
 * now get the intersection of all possible combinations taking 2 at a time and taking 1 at a time.
 * now get the union of all the intersections avl trees.
+---
 so the final order of the result will be
 * the urls containing all the three keywords(arranged in order of frequency of keyword in url)
 * the urls containing two keywords (arranged in order of frequency of keyword in url)
