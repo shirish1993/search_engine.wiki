@@ -1,5 +1,3 @@
-
-***
 ### Database design
 **1. URL trie **
      trie is created of all the visited url and unique url id is stored in the leaf.
